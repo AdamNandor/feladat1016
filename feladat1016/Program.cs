@@ -14,6 +14,7 @@ namespace feladat1016
 
             int kod = int.Parse(Console.ReadLine());
             string abc = "aábcdeéfghiíjklmnoóöőpqrstuúüűvwxyz";
+
         }
     }
 }
